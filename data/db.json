@@ -1,0 +1,71 @@
+{
+  "hero": {
+    "title": "Lorem ipsum dolor sit amet, consectetur",
+    "subtitle": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "cta": "Get Started"
+  },
+  "services": [
+    {
+      "id": 1,
+      "title": "Lorem ipsum",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    {
+      "id": 2,
+      "title": "Lorem ipsum",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    {
+      "id": 3,
+      "title": "Lorem ipsum",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    }
+  ],
+  "comparison": {
+    "oldWay": {
+      "title": "Old Way",
+      "items": [
+        "Lorem ipsum dolor",
+        "Lorem ipsum dolor",
+        "Lorem ipsum dolor",
+        "Lorem ipsum dolor"
+      ]
+    },
+    "newWay": {
+      "title": "New Way",
+      "items": [
+        "Lorem ipsum dolor",
+        "Lorem ipsum dolor",
+        "Lorem ipsum dolor",
+        "Lorem ipsum dolor"
+      ]
+    }
+  },
+  "features": [
+      {
+          "id": 1,
+          "title": "Powerful Features for Image Enhancer ipsum!",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+          "image": "/placeholder.png"
+      },
+      {
+          "id": 2,
+          "title": "Powerful Features for Image Enhancer ipsum!",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+          "image": "/placeholder.png"
+      },
+      {
+          "id": 3,
+          "title": "Powerful Features for Image Enhancer ipsum!",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+          "image": "/placeholder.png"
+      }
+
+  ],
+  "navigation": [
+    { "label": "Home", "href": "/" },
+    { "label": "Services", "href": "#services" },
+    { "label": "Features", "href": "#features" },
+    { "label": "Contact", "href": "#contact" }
+  ]
+}
